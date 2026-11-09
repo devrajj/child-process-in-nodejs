@@ -13,7 +13,7 @@
   "author": "DEVRAJ SEN",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.17.3",
+    "express": "^4.22.0",
     "loadtest": "^5.2.0"
   }
 }
